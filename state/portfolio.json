@@ -1,14 +1,15 @@
 {
  "applied_splits": [],
- "bench_index": 0.9593690242638815,
- "cash": 36282.23500000001,
+ "bench_index": 0.9749043973394561,
+ "cash": 46282.23500000001,
  "contributed_months": [
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
  "core": {
-  "contributed": 240000.0,
+  "contributed": 280000.0,
   "stale": false,
-  "value": 233091.7092579207
+  "value": 276236.0063654113
  },
  "history": [
   {
@@ -217,21 +218,71 @@
    "equity": 56020.24,
    "flow": 0.0,
    "nav": 0.932234
+  },
+  {
+   "bench": 0.974904,
+   "cash": 46282.24,
+   "core": 276236.01,
+   "date": "2026-11-30",
+   "equity": 66416.24,
+   "flow": 10000,
+   "nav": 0.938823
   }
  ],
- "last_rebalance": "2026-10-30",
- "last_session": "2026-11-27",
+ "last_rebalance": "2026-11-30",
+ "last_session": "2026-11-30",
  "mode": "paper",
  "pause_rebalances_left": 0,
  "peak_nav": 1.01241576,
- "pending": [],
+ "pending": [
+  {
+   "created": "2026-11-30",
+   "momentum": null,
+   "rank": 13,
+   "reason": "rank_dropped",
+   "ref_price": 7922.0,
+   "shares": 1,
+   "side": "sell",
+   "ticker": "8411.T"
+  },
+  {
+   "created": "2026-11-30",
+   "momentum": 0.7008780402886823,
+   "rank": 3,
+   "reason": "momentum",
+   "ref_price": 6743.0,
+   "shares": 2,
+   "side": "buy",
+   "ticker": "9104.T"
+  },
+  {
+   "created": "2026-11-30",
+   "momentum": 0.6478658100383574,
+   "rank": 4,
+   "reason": "momentum",
+   "ref_price": 2417.0,
+   "shares": 6,
+   "side": "buy",
+   "ticker": "6178.T"
+  },
+  {
+   "created": "2026-11-30",
+   "momentum": 0.6351486554771459,
+   "rank": 5,
+   "reason": "momentum",
+   "ref_price": 5440.0,
+   "shares": 3,
+   "side": "buy",
+   "ticker": "8725.T"
+  }
+ ],
  "positions": {
   "7182.T": {
    "cost_basis": 12144.131999999998,
    "entry_date": "2026-10-27",
    "entry_price": 3033.0,
    "high_water": 3200.0,
-   "last_price": 3009.0,
+   "last_price": 3053.0,
    "shares": 4,
    "ticker": "7182.T"
   },
@@ -240,7 +291,7 @@
    "entry_date": "2026-10-27",
    "entry_price": 7579.0,
    "high_water": 8243.0,
-   "last_price": 7702.0,
+   "last_price": 7922.0,
    "shares": 1,
    "ticker": "8411.T"
   }
@@ -249,9 +300,9 @@
  "realized_by_year": {
   "2026": -3987.0539999999983
  },
- "session_count": 23,
+ "session_count": 24,
  "start_date": "2026-10-26",
- "total_contributed": 60000.0,
+ "total_contributed": 70000.0,
  "trades": [
   {
    "cost_basis": 10483.472999999998,
@@ -278,6 +329,6 @@
    "ticker": "6752.T"
   }
  ],
- "units": 60092.49000056276,
+ "units": 70744.12068817648,
  "version": 1
 }
