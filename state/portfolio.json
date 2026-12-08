@@ -1,6 +1,6 @@
 {
  "applied_splits": [],
- "bench_index": 0.978011515717829,
+ "bench_index": 0.9789675240885732,
  "cash": 10071.062000000013,
  "contributed_months": [
   "2026-10",
@@ -9,7 +9,7 @@
  "core": {
   "contributed": 280000.0,
   "stale": false,
-  "value": 273623.6168130939
+  "value": 273526.8616444896
  },
  "history": [
   {
@@ -272,10 +272,19 @@
    "equity": 66408.06,
    "flow": 0.0,
    "nav": 0.938708
+  },
+  {
+   "bench": 0.978968,
+   "cash": 10071.06,
+   "core": 273526.86,
+   "date": "2026-12-08",
+   "equity": 66083.06,
+   "flow": 0.0,
+   "nav": 0.934114
   }
  ],
  "last_rebalance": "2026-11-30",
- "last_session": "2026-12-07",
+ "last_session": "2026-12-08",
  "mode": "paper",
  "pause_rebalances_left": 0,
  "peak_nav": 1.01241576,
@@ -286,7 +295,7 @@
    "entry_date": "2026-12-01",
    "entry_price": 2414.5,
    "high_water": 2464.5,
-   "last_price": 2360.5,
+   "last_price": 2357.5,
    "shares": 6,
    "ticker": "6178.T"
   },
@@ -295,7 +304,7 @@
    "entry_date": "2026-10-27",
    "entry_price": 3033.0,
    "high_water": 3200.0,
-   "last_price": 3050.0,
+   "last_price": 3000.0,
    "shares": 4,
    "ticker": "7182.T"
   },
@@ -304,7 +313,7 @@
    "entry_date": "2026-12-01",
    "entry_price": 5373.0,
    "high_water": 5483.0,
-   "last_price": 5394.0,
+   "last_price": 5385.0,
    "shares": 3,
    "ticker": "8725.T"
   },
@@ -313,7 +322,7 @@
    "entry_date": "2026-12-01",
    "entry_price": 6780.0,
    "high_water": 6980.0,
-   "last_price": 6896.0,
+   "last_price": 6856.0,
    "shares": 2,
    "ticker": "9104.T"
   }
@@ -322,7 +331,7 @@
  "realized_by_year": {
   "2026": -3574.6399999999967
  },
- "session_count": 29,
+ "session_count": 30,
  "start_date": "2026-10-26",
  "total_contributed": 70000.0,
  "trades": [
