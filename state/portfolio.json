@@ -1,6 +1,6 @@
 {
  "applied_splits": [],
- "bench_index": 0.9831470999181934,
+ "bench_index": 0.9720422755773039,
  "cash": 10071.062000000013,
  "contributed_months": [
   "2026-10",
@@ -9,7 +9,7 @@
  "core": {
   "contributed": 280000.0,
   "stale": false,
-  "value": 273746.09349410946
+  "value": 270766.2738987454
  },
  "history": [
   {
@@ -326,21 +326,41 @@
    "equity": 62126.06,
    "flow": 0.0,
    "nav": 0.87818
+  },
+  {
+   "bench": 0.972042,
+   "cash": 10071.06,
+   "core": 270766.27,
+   "date": "2026-12-16",
+   "equity": 61428.06,
+   "flow": 0.0,
+   "nav": 0.868313
   }
  ],
  "last_rebalance": "2026-11-30",
- "last_session": "2026-12-15",
+ "last_session": "2026-12-16",
  "mode": "paper",
  "pause_rebalances_left": 0,
  "peak_nav": 1.01241576,
- "pending": [],
+ "pending": [
+  {
+   "created": "2026-12-16",
+   "momentum": null,
+   "rank": null,
+   "reason": "trailing_stop",
+   "ref_price": 2719.0,
+   "shares": 4,
+   "side": "sell",
+   "ticker": "7182.T"
+  }
+ ],
  "positions": {
   "6178.T": {
    "cost_basis": 14501.487,
    "entry_date": "2026-12-01",
    "entry_price": 2414.5,
    "high_water": 2464.5,
-   "last_price": 2180.5,
+   "last_price": 2145.0,
    "shares": 6,
    "ticker": "6178.T"
   },
@@ -349,7 +369,7 @@
    "entry_date": "2026-10-27",
    "entry_price": 3033.0,
    "high_water": 3200.0,
-   "last_price": 2742.5,
+   "last_price": 2719.0,
    "shares": 4,
    "ticker": "7182.T"
   },
@@ -358,7 +378,7 @@
    "entry_date": "2026-12-01",
    "entry_price": 5373.0,
    "high_water": 5483.0,
-   "last_price": 4962.0,
+   "last_price": 4923.0,
    "shares": 3,
    "ticker": "8725.T"
   },
@@ -367,7 +387,7 @@
    "entry_date": "2026-12-01",
    "entry_price": 6780.0,
    "high_water": 6980.0,
-   "last_price": 6558.0,
+   "last_price": 6421.0,
    "shares": 2,
    "ticker": "9104.T"
   }
@@ -376,7 +396,7 @@
  "realized_by_year": {
   "2026": -3574.6399999999967
  },
- "session_count": 35,
+ "session_count": 36,
  "start_date": "2026-10-26",
  "total_contributed": 70000.0,
  "trades": [
