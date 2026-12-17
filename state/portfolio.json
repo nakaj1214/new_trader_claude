@@ -1,7 +1,7 @@
 {
  "applied_splits": [],
- "bench_index": 0.9720422755773039,
- "cash": 10071.062000000013,
+ "bench_index": 0.988822944211405,
+ "cash": 21032.09000000001,
  "contributed_months": [
   "2026-10",
   "2026-11"
@@ -9,7 +9,7 @@
  "core": {
   "contributed": 280000.0,
   "stale": false,
-  "value": 270766.2738987454
+  "value": 272752.82029565476
  },
  "history": [
   {
@@ -335,50 +335,39 @@
    "equity": 61428.06,
    "flow": 0.0,
    "nav": 0.868313
+  },
+  {
+   "bench": 0.988823,
+   "cash": 21032.09,
+   "core": 272752.82,
+   "date": "2026-12-17",
+   "equity": 62148.09,
+   "flow": 0.0,
+   "nav": 0.878491
   }
  ],
  "last_rebalance": "2026-11-30",
- "last_session": "2026-12-16",
+ "last_session": "2026-12-17",
  "mode": "paper",
  "pause_rebalances_left": 0,
  "peak_nav": 1.01241576,
- "pending": [
-  {
-   "created": "2026-12-16",
-   "momentum": null,
-   "rank": null,
-   "reason": "trailing_stop",
-   "ref_price": 2719.0,
-   "shares": 4,
-   "side": "sell",
-   "ticker": "7182.T"
-  }
- ],
+ "pending": [],
  "positions": {
   "6178.T": {
    "cost_basis": 14501.487,
    "entry_date": "2026-12-01",
    "entry_price": 2414.5,
    "high_water": 2464.5,
-   "last_price": 2145.0,
+   "last_price": 2186.0,
    "shares": 6,
    "ticker": "6178.T"
-  },
-  "7182.T": {
-   "cost_basis": 12144.131999999998,
-   "entry_date": "2026-10-27",
-   "entry_price": 3033.0,
-   "high_water": 3200.0,
-   "last_price": 2719.0,
-   "shares": 4,
-   "ticker": "7182.T"
   },
   "8725.T": {
    "cost_basis": 16135.118999999999,
    "entry_date": "2026-12-01",
    "entry_price": 5373.0,
    "high_water": 5483.0,
-   "last_price": 4923.0,
+   "last_price": 4946.0,
    "shares": 3,
    "ticker": "8725.T"
   },
@@ -387,16 +376,16 @@
    "entry_date": "2026-12-01",
    "entry_price": 6780.0,
    "high_water": 6980.0,
-   "last_price": 6421.0,
+   "last_price": 6581.0,
    "shares": 2,
    "ticker": "9104.T"
   }
  },
  "price_anomalies": {},
  "realized_by_year": {
-  "2026": -3574.6399999999967
+  "2026": -4757.743999999994
  },
- "session_count": 36,
+ "session_count": 37,
  "start_date": "2026-10-26",
  "total_contributed": 70000.0,
  "trades": [
@@ -435,6 +424,18 @@
    "return_pct": 0.054360997229449745,
    "shares": 1,
    "ticker": "8411.T"
+  },
+  {
+   "cost_basis": 12144.131999999998,
+   "entry_date": "2026-10-27",
+   "exit_date": "2026-12-17",
+   "exit_reason": "trailing_stop",
+   "holding_sessions": 35,
+   "pnl": -1183.1039999999975,
+   "proceeds": 10961.028,
+   "return_pct": -0.09742186596785984,
+   "shares": 4,
+   "ticker": "7182.T"
   }
  ],
  "units": 70744.12068817648,
